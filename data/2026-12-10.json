@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 18:07",
+  "notices": [],
+  "articles": [
+    {
+      "title": "谷歌Gemini工作助手全球上线",
+      "summary": "谷歌把Gemini智能体推向全球，能在Gmail、文档、Slack等工具里替你干活，还能定制小助手。",
+      "why": "这是大厂把AI从聊天框推进到日常办公的关键一步，普通人用AI干活的门槛又低了。",
+      "category": "Agent",
+      "beginner_takeaway": "可以留意：以后AI不只是回答问题，而是直接帮你操作软件。",
+      "for_me": "",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "source_title": "Google is rolling out its Gemini AI agent for work",
+      "source_name": "The Verge AI"
+    },
+    {
+      "title": "ChatGPT新增暴力话题干预",
+      "summary": "OpenAI给ChatGPT加了新保护：当对话持续出现暴力倾向时，会弹警告、结束对话甚至暂停账号。",
+      "why": "说明主流AI产品开始主动管住高风险对话，普通用户使用时多了一层安全网。",
+      "category": "公司",
+      "beginner_takeaway": "值得想：AI该在什么时候打断人？这会影响你以后怎么跟AI聊天。",
+      "for_me": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source_title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "source_name": "The Verge AI"
+    },
+    {
+      "title": "DeepSeek传明年冲刺IPO",
+      "summary": "路透社称DeepSeek计划2027年2月前提交上市申请，目标估值约2500亿美元。",
+      "why": "国产大模型公司若真上市，会影响国内AI工具生态和就业方向，值得持续关注。",
+      "category": "公司",
+      "beginner_takeaway": "可以观察：国产AI公司从技术竞赛走向资本市场，会带来哪些新工具。",
+      "for_me": "",
+      "url": "https://www.ithome.com/1/040/041.htm",
+      "source_title": "消息称 DeepSeek 计划在明年 2 月初前提交 IPO 文件",
+      "source_name": "IT之家"
+    },
+    {
+      "title": "英伟达财报列出一堆风险",
+      "summary": "英伟达在正式财报文件里密集提示风险，涉及出口合规、中国销售和新型云服务商问题。",
+      "why": "AI芯片龙头公开承认麻烦，说明AI硬件生意没表面那么顺，会影响后续AI产品价格和供给。",
+      "category": "公司",
+      "beginner_takeaway": "值得留意：AI热潮背后，卖铲子的公司也有自己的难题。",
+      "for_me": "",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+      "source_title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "source_name": "TechCrunch AI"
+    },
+    {
+      "title": "黄仁勋年薪被降到1美元",
+      "summary": "英伟达宣布把CEO黄仁勋的工资降到1美元，直到本财年结束。",
+      "why": "象征意义大：创始人拿象征性工资，通常和公司治理或外界压力有关，普通读者可当行业风向看。",
+      "category": "公司",
+      "beginner_takeaway": "可以想：高管薪酬变化往往反映公司正面临什么局面。",
+      "for_me": "",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+      "source_title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "source_name": "TechCrunch AI"
+    },
+    {
+      "title": "AI视频价格打到1分钱每秒",
+      "summary": "秘塔把AI视频生成做到约1分钱每秒，15秒2K视频约2毛钱，用的是MiniMax模型。",
+      "why": "视频生成越来越便宜，普通人做短视频、课件的成本会明显下降。",
+      "category": "视频",
+      "beginner_takeaway": "可以关注：便宜的视频生成会不会让内容创作更普及。",
+      "for_me": "",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "source_title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "source_name": "量子位"
+    },
+    {
+      "title": "苹果Siri AI仍听不懂人话",
+      "summary": "报道称苹果明年想推桌面机器人，但Siri的AI能力还卡壳，理解自然语言仍有困难。",
+      "why": "提醒大家：大厂AI语音助手还没到万能程度，别对宣传过度期待。",
+      "category": "机器人",
+      "beginner_takeaway": "值得观察：语音助手到底什么时候能真正听懂复杂指令。",
+      "for_me": "",
+      "url": "https://www.ifanr.com/1699948",
+      "source_title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
+      "source_name": "爱范儿"
+    },
+    {
+      "title": "前X产品负责人做机器人信任",
+      "summary": "前X产品负责人创办Foil，帮企业分辨网络上的好机器人和坏机器人。",
+      "why": "AI代理越来越多，怎么确认对面是人是机、是善意还是恶意，会成为日常问题。",
+      "category": "Agent",
+      "beginner_takeaway": "可以想：以后上网遇到的不只是人，还有各种AI代理。",
+      "for_me": "",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+      "source_title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "source_name": "TechCrunch AI"
+    },
+    {
+      "title": "AI制药公司估值15亿美元",
+      "summary": "成立不到两年的AI制药公司Valkai获B轮融资，估值达15亿美元，投资方包括红杉等。",
+      "why": "说明AI找药仍是资本热点，长期可能影响新药研发速度和医疗成本。",
+      "category": "应用",
+      "beginner_takeaway": "可以留意：AI在医药领域的落地进展，而不只是聊天机器人。",
+      "for_me": "",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+      "source_title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "source_name": "TechCrunch AI"
+    },
+    {
+      "title": "纽约州长用AI改500多项法规",
+      "summary": "纽约州长称借助AI推动500多项监管改革，涉及几十个州机构，后续还有更多。",
+      "why": "政府开始把AI用在行政流程上，可能影响普通人办事效率，也是AI落地的现实样本。",
+      "category": "政策",
+      "beginner_takeaway": "值得关注：AI进政府办事流程，效果和风险都该盯着。",
+      "for_me": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "source_title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "source_name": "The Verge AI"
+    }
+  ],
+  "plain_summary": "谷歌将Gemini工作助手推向全球，可在Gmail、文档、Slack等工具中执行任务并支持定制。OpenAI为ChatGPT新增暴力话题干预，对话持续出现暴力倾向时会警告、结束对话甚至暂停账号。路透社称DeepSeek计划2027年2月前提交上市申请，目标估值约2500亿美元。英伟达财报密集提示出口合规、中国销售等风险，并宣布将CEO黄仁勋工资降至1美元至本财年结束。秘塔将AI视频生成做到约1分钱每秒。报道称苹果Siri理解自然语言仍有困难。前X产品负责人创办Foil，帮企业分辨网络上的好机器人和坏机器人。AI制药公司Valkai获B轮融资，估值达15亿美元。纽约州长称借助AI推动500多项监管改革。",
+  "github": {
+    "top_starred": [
+      {
+        "name": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
+        "stars": 320504,
+        "forks": 46948,
+        "language": "JavaScript",
+        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "tagline": "为多种AI编程工具优化性能的智能体增强系统",
+        "explanation": "这个项目为 Claude Code、Codex、Cursor 等 AI 编程助手提供技能、直觉、记忆、安全和研究优先的开发能力，目标是提升这些智能体的整体表现。适合已经在用 AI 写代码、希望让助手更聪明更可靠的人。具体支持范围和安装方式描述有限，请查看原项目确认。"
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "stars": 269813,
+        "forks": 61614,
+        "language": "Python",
+        "desc": "The agent that grows with you",
+        "tagline": "一个会随你一起成长的AI智能体",
+        "explanation": "项目描述只有「与你共同成长的智能体」一句，信息非常有限，无法确认它具体能做什么、如何安装或支持哪些平台。从名称看它可能是一个通用 AI 助手框架，但这是推测。建议直接查看原项目确认功能后再决定是否适合自己。"
+      },
+      {
+        "name": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "stars": 218808,
+        "forks": 11540,
+        "language": "TypeScript",
+        "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "tagline": "让AI智能体联网获取知识的网页数据基础设施",
+        "explanation": "这个项目为 AI 智能体提供知识基础设施，把它们连接到网页，以及名为 Alexandria 的资料库。适合需要让 AI 助手获取实时或外部信息的场景，例如让智能体查网页资料后再回答问题。具体接入方式和收费情况描述不足，请查看原项目确认。"
+      },
+      {
+        "name": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "stars": 208158,
+        "forks": 12077,
+        "language": "JavaScript",
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "tagline": "让AI智能体像最懒的资深程序员那样思考",
+        "explanation": "项目主张「最好的代码是你从没写过的代码」，让 AI 智能体模仿资深开发者尽量少写代码的思路，可能用于减少不必要的代码产出。适合想让 AI 编程助手更精简、避免过度设计的人。具体实现方式和效果描述有限，请查看原项目确认。"
+      },
+      {
+        "name": "ollama/ollama",
+        "url": "https://github.com/ollama/ollama",
+        "stars": 189806,
+        "forks": 19502,
+        "language": "Go",
+        "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+        "tagline": "在本地快速运行多种开源大模型的工具",
+        "explanation": "这个项目让你快速上手运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 等多种模型。适合想在自己电脑上体验或使用开源大模型的人，例如本地测试对话模型。具体硬件要求和支持平台描述不足，请查看原项目确认。"
+      }
+    ],
+    "trending": [
+      {
+        "name": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "stars": 5464,
+        "forks": 502,
+        "language": "JavaScript",
+        "desc": "Game-Anything: Play Games. Learn Anything",
+        "tagline": "通过玩游戏来学习各种知识的AI项目",
+        "explanation": "项目口号是「玩游戏，学任何东西」，从描述看它把游戏与学习结合，可能让 AI 或用户通过游戏过程获取知识。适合对游戏化学习感兴趣的人。但项目描述信息有限，具体玩法、技术原理和适用人群请查看原项目确认。"
+      },
+      {
+        "name": "liebridunin1973/meshmuse",
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "stars": 1421,
+        "forks": 19,
+        "language": "",
+        "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "tagline": "连接Blender与AI模型的助手和MCP桥接工具",
+        "explanation": "这个项目为 Blender 提供 AI 助手和 MCP 桥接：你可以和本地或云端模型聊天，让它在你场景中创建物体、材质和灯光，也能让外部 AI 客户端连接进来。适合用 Blender 做 3D 创作、想用自然语言辅助建模的人。具体安装和支持模型请查看原项目。"
+      },
+      {
+        "name": "EL4CTEO/rust-blender-mcp",
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+        "stars": 1176,
+        "forks": 90,
+        "language": "Rust",
+        "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+        "tagline": "用Rust重写的Blender MCP，工具调用快20倍",
+        "explanation": "这是 Blender MCP 的 Rust 实现版本，宣称工具调用速度提升 20 倍。适合已经使用 Blender MCP、希望获得更快响应的人，例如频繁通过 AI 控制 Blender 的场景。具体功能范围、安装方式和兼容性描述有限，请查看原项目确认。"
+      },
+      {
+        "name": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "stars": 981,
+        "forks": 98,
+        "language": "TypeScript",
+        "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "tagline": "无需SDK的WebGL2 Live2D虚拟形象工作室",
+        "explanation": "这个项目是面向 LangCore 的零 SDK WebGL2 Live2D 工作室，包含 47 部分模型绑定、物理效果、本地 ARKit 52 隐私面部追踪，以及五语言桌面和移动端界面与 Agent Skill。适合想做虚拟形象、面部驱动展示的创作者。具体使用门槛请查看原项目。"
+      },
+      {
+        "name": "sarvarbekabdupattoyev/dictator-win",
+        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "stars": 821,
+        "forks": 7,
+        "language": "Python",
+        "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+        "tagline": "Windows上的开源Hermes AI智能体，可控制应用和浏览器",
+        "explanation": "这个项目是面向 Windows 的开源 Hermes AI 智能体，可以控制应用、文件和 Chrome，在隔离的 Docker 环境中运行，通过 Telegram 发送任务，并提供交互式图谱查看 Deep Memory。适合想让 AI 代为操作电脑、远程下任务的用户。具体配置要求请查看原项目。"
+      }
+    ]
+  },
+  "huggingface": {
+    "spaces": [
+      {
+        "name": "harness-hub/harness-leaderboard",
+        "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+        "likes": 757,
+        "sdk": "docker",
+        "desc": "Which coding-agent harness should you use for your model?",
+        "tagline": "帮你挑选适合自己模型的编程智能体框架的排行榜",
+        "explanation": "这是一个 Docker 类型的在线应用，主题是回答「你的模型该配哪个编程智能体框架」。它可能以排行榜形式对比不同框架与模型的搭配效果，帮助了解各类 coding-agent 工具。资料仅给出这一句描述，具体评分方式、收录范围和用法请查看项目页。"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+        "likes": 267,
+        "sdk": "gradio",
+        "desc": "Unlimited SVG",
+        "tagline": "百度推出的 SVG 图形生成演示应用",
+        "explanation": "这是一个 Gradio 在线演示，名称为 Unlimited SVG，从名称和类型看与 SVG 矢量图形生成相关。描述只有「Unlimited SVG」一句，资料不足，具体输入输出形式、是否支持文本生成图形等功能请查看项目页，不要凭名称推断能力。"
+      },
+      {
+        "name": "rdata92/qwen-image-21-uncensored",
+        "url": "https://huggingface.co/spaces/rdata92/qwen-image-21-uncensored",
+        "likes": 419,
+        "sdk": "gradio",
+        "desc": "Uncensored Qwen-Image-2.1 generate + edit",
+        "tagline": "基于 Qwen-Image 2.1 的无审查图像生成与编辑演示",
+        "explanation": "这是一个 Gradio 在线应用，描述说明它基于 Qwen-Image-2.1 做图像生成和编辑，并标注为无审查版本。适合了解图像生成模型的交互形式。资料未说明具体参数、限制或使用条件，细节请查看项目页。"
+      },
+      {
+        "name": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+        "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+        "likes": 407,
+        "sdk": "gradio",
+        "desc": "One-step image enhancement and super-resolution",
+        "tagline": "一步完成图像增强与超分辨率的演示",
+        "explanation": "这是 Kandinsky 实验室的 Gradio 演示，描述称其用一步完成图像增强和超分辨率，即把低清图片变清晰、提升画质。适合直观感受图像修复类模型的效果。资料未说明支持的图片规格和限制，具体请查看项目页。"
+      },
+      {
+        "name": "rdata92/LTX-2.3-10Eros",
+        "url": "https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros",
+        "likes": 489,
+        "sdk": "gradio",
+        "desc": "ltx 2.3 improved image-to-video with 10eros & native audio",
+        "tagline": "LTX 2.3 改进版图生视频演示，带原生音频",
+        "explanation": "这是一个 Gradio 应用，描述称其为 LTX 2.3 改进的图像转视频工具，并带有原生音频。用户可能上传图片生成视频。资料未说明时长、分辨率、音频如何产生等细节，具体能力请查看项目页，不要自行推断。"
+      }
+    ],
+    "models": [
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "likes": 7675,
+        "downloads": 185717,
+        "pipeline_tag": "image-text-to-text",
+        "tagline": "Qwen4 系列 35B 参数的多模态大模型",
+        "explanation": "这是 Qwen 官方发布的 Qwen4-35B-A3B 模型，任务类型为图像文本转文本，即能同时接收图片和文字并输出文字，属于多模态大模型。描述为空，资料不足，具体能力、上下文长度和评测表现请查看项目页。"
+      },
+      {
+        "name": "unsloth/Qwen4-35B-A3B-GGUF",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+        "likes": 3091,
+        "downloads": 19657794,
+        "pipeline_tag": "image-text-to-text",
+        "tagline": "Qwen4 35B 多模态模型的 GGUF 量化版",
+        "explanation": "这是 unsloth 发布的 Qwen4-35B-A3B GGUF 版本，任务类型为图像文本转文本。GGUF 是常见的本地推理量化格式，通常便于在本地工具中加载运行。描述为空，资料不足，量化等级和硬件需求请查看项目页。"
+      },
+      {
+        "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "likes": 2198,
+        "downloads": 5282855,
+        "pipeline_tag": "image-text-to-text",
+        "tagline": "Qwen4 35B 多模态模型的无审查 GGUF 版",
+        "explanation": "这是 AtomicChat 发布的 Qwen4-35B-A3B 无审查 GGUF 版本，任务类型为图像文本转文本，即在量化格式基础上做了去审查处理。描述为空，资料不足，具体改动程度和使用限制请查看项目页。"
+      },
+      {
+        "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+        "likes": 1349,
+        "downloads": 1597387,
+        "pipeline_tag": "image-text-to-text",
+        "tagline": "Qwen4 35B 多模态模型的 GSQ 量化 GGUF 版",
+        "explanation": "这是 ISTA-DASLab 发布的 Qwen4-35B-A3B GGUF 版本，名称中含 GSQ-RCO，应指某种量化方法，任务类型为图像文本转文本。描述为空，资料不足，量化方案细节和效果请查看项目页。"
+      },
+      {
+        "name": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "likes": 3018,
+        "downloads": 33180,
+        "pipeline_tag": "image-text-to-text",
+        "tagline": "百度 Unlimited SVG 项目的多模态版本条目",
+        "explanation": "该条目与第 2 条同名，均为百度 Unlimited SVG，但此处任务类型标为图像文本转文本，可能对应同一项目的模型侧条目。描述为空，资料不足，它与演示应用的关系及具体功能请查看项目页。"
+      }
+    ],
+    "papers": [
+      {
+        "date": "2026-12-10",
+        "items": [
+          {
+            "id": "2612.13820",
+            "title_en": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+            "summary": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' ability to perceive the full range of human states untested. We introduce PsyPhys-Bench, a systematic evaluation of both kinds of cues: 10,110 test items from 21 public datasets that cover six facial and ",
+            "upvotes": 109,
+            "url": "https://huggingface.co/papers/2612.13820",
+            "title_cn": "PsyPhys-Bench：视觉语言模型能从人脸感知心理与生理状态吗？",
+            "note": "构建万条测试项，系统评测视觉语言模型从面部表情及脉搏呼吸等线索推断人的状态。"
+          },
+          {
+            "id": "2612.11844",
+            "title_en": "Coding2Anything",
+            "summary": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what conditions. We argue that these developments can be understood within a common production paradigm, Coding2Anything, in which code serves as an interface for generation and control. We review represent",
+            "upvotes": 60,
+            "url": "https://huggingface.co/papers/2612.11844",
+            "title_cn": "Coding2Anything",
+            "note": "提出代码作为生成与控制统一接口的新范式，综述其在媒体、交互世界与物理控制中的应用。"
+          },
+          {
+            "id": "2612.11463",
+            "title_en": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+            "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighb",
+            "upvotes": 54,
+            "url": "https://huggingface.co/papers/2612.11463",
+            "title_cn": "CausalViT：百万级Token规模的原生因果视觉编码器",
+            "note": "设计3:1混合时空骨干，兼顾帧内双向交互与严格跨帧因果，支持百万级视觉Token。"
+          },
+          {
+            "id": "2612.15097",
+            "title_en": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+            "summary": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--visual videos alongside arbitrarily interleaved inputs. All variants are trained through a three-stage pipeline combining large-scale omnimodal alignment and cura",
+            "upvotes": 42,
+            "url": "https://huggingface.co/papers/2612.15097",
+            "title_cn": "WeMM-Embedding-Omni：跨模态、跨任务、跨规模推进嵌入前沿",
+            "note": "发布0.9B至35B通用全模态嵌入模型系列，支持文本图像音视频及交错输入。"
+          },
+          {
+            "id": "2612.13082",
+            "title_en": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+            "summary": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-o",
+            "upvotes": 39,
+            "url": "https://huggingface.co/papers/2612.13082",
+            "title_cn": "OpticsLab：LLM智能体能做实验室实验吗？",
+            "note": "把评测从推理推向动手实验，考察智能体在噪声仪器和有限预算下完成光学实验。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-09",
+        "items": [
+          {
+            "id": "2612.09310",
+            "title_en": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+            "summary": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probability gaps, producing more discriminative targets that can improve student learning. However, we observe that training with extrapolated targets can be highly unstable across random seeds, with some runs collapsing within only a few training steps. Further analysis reveals a consistent signature of th",
+            "upvotes": 86,
+            "url": "https://huggingface.co/papers/2612.09310",
+            "title_cn": "ECOS：探索校准的在线策略自蒸馏",
+            "note": "发现奖励外推目标训练不稳定，提出探索校准方法提升在线自蒸馏的稳定性。"
+          },
+          {
+            "id": "2612.09708",
+            "title_en": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+            "summary": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories. The training tasks span software engineering, terminal operation, and scientific and professional workflows. ",
+            "upvotes": 75,
+            "url": "https://huggingface.co/papers/2612.09708",
+            "title_cn": "ZGCM-1.5-27B：后训练中“刷榜”收益与局限的完全开放研究",
+            "note": "用公开基准诊断能力缺口，迭代构造新任务做后训练，开放模型并分析刷榜边界。"
+          },
+          {
+            "id": "2612.11567",
+            "title_en": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+            "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its own modifications, gating promotions solely by aggregate metrics admits silent numerical errors that corrupt the baseline and lock out later repairs. We introduce Armil, a system for verifiable recursive self-improvement (VRSI). In Armil, a self-hosted optimizer improves its own execution stack and c",
+            "upvotes": 74,
+            "url": "https://huggingface.co/papers/2612.11567",
+            "title_cn": "Armil：AI基础设施的可验证递归自我改进",
+            "note": "针对模型优化自身运行时可能引入静默数值错误，提出可验证的递归自我改进系统。"
+          },
+          {
+            "id": "2612.12838",
+            "title_en": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+            "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such",
+            "upvotes": 74,
+            "url": "https://huggingface.co/papers/2612.12838",
+            "title_cn": "RSI-Exam 1.0：通过可执行研究评测递归自我改进",
+            "note": "构建基准考察智能体能否真正改进已有方法，而非仅提升所观测指标。"
+          },
+          {
+            "id": "2612.12517",
+            "title_en": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+            "summary": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions. We build this division of labour into one full-duplex audio-language model: in Sophon-Realtime v2, a single 27B model on one GPU judges when the user has finished, reasons privately from the user's a",
+            "upvotes": 56,
+            "url": "https://huggingface.co/papers/2612.12517",
+            "title_cn": "早说晚定：全双工语音模型边思考边说话的主播-制片人架构",
+            "note": "用主播与制片人分工思路，让单个27B全双工语音模型边应答边私下推理。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "items": [
+          {
+            "id": "2612.05429",
+            "title_en": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+            "summary": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual references. Users can ask characters to move, handle objects, or change clothes and backgrounds during a stream. Vidu S3-Editing edits incoming video streams, covering clothing changes, style transfer, backgro",
+            "upvotes": 219,
+            "url": "https://huggingface.co/papers/2612.05429",
+            "title_cn": "Vidu S3：实时交互、编辑与代码驱动游戏",
+            "note": "基于混合专家骨干，在消费级GPU实时输出1080p，支持角色交互、视频编辑与游戏。"
+          },
+          {
+            "id": "2612.05701",
+            "title_en": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+            "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol m",
+            "upvotes": 153,
+            "url": "https://huggingface.co/papers/2612.05701",
+            "title_cn": "具身智能分级：通往自进化机器人的愿景与路线图",
+            "note": "提出六级具身智能框架，按任务广度与学习自主性描述系统能力获取与保留。"
+          },
+          {
+            "id": "2612.11222",
+            "title_en": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+            "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with v",
+            "upvotes": 116,
+            "url": "https://huggingface.co/papers/2612.11222",
+            "title_cn": "首尔驾驶模型：把真实街道变成可编程驾驶世界",
+            "note": "耦合城市级交通仿真与视频生成，同时 grounding 街道外观与交通动态。"
+          },
+          {
+            "id": "2612.11702",
+            "title_en": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+            "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with",
+            "upvotes": 84,
+            "url": "https://huggingface.co/papers/2612.11702",
+            "title_cn": "WorldRender：面向代理条件世界建模的多模态多保真数据集",
+            "note": "构建多代理类型与多细节层次的数据集，支撑代理加视频扩散的交互世界模型。"
+          },
+          {
+            "id": "2612.11533",
+            "title_en": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+            "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the a",
+            "upvotes": 70,
+            "url": "https://huggingface.co/papers/2612.11533",
+            "title_cn": "LoopMax：面向循环Transformer的激进投机解码",
+            "note": "针对循环Transformer解码延迟高，改进投机解码以缓解草稿与全深度目标不匹配。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "items": [
+          {
+            "id": "2612.04464",
+            "title_en": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+            "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company environments, each a full nine-hour workday buil",
+            "upvotes": 81,
+            "url": "https://huggingface.co/papers/2612.04464",
+            "title_cn": "ORGWorld：评测AI智能体在真实公司环境中的协作同事能力",
+            "note": "构建56个模拟公司、每个九小时工作日，考察智能体自主推断职责并协调工作。"
+          },
+          {
+            "id": "2612.07395",
+            "title_en": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+            "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA wit",
+            "upvotes": 61,
+            "url": "https://huggingface.co/papers/2612.07395",
+            "title_cn": "MiniMax稀疏注意力2：前沿规模下的硬件高效长上下文建模",
+            "note": "与硬件约束协同设计稀疏注意力，让理论FLOPs下降真正转化为端到端加速。"
+          },
+          {
+            "id": "2612.07890",
+            "title_en": "CodeV: Taming Video Generation via Agentic Coding",
+            "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generati",
+            "upvotes": 41,
+            "url": "https://huggingface.co/papers/2612.07890",
+            "title_cn": "CodeV：用智能体编码驯服视频生成",
+            "note": "以代码驱动时空代理生成，提升视频生成的细粒度意图对齐与跨镜头一致性。"
+          },
+          {
+            "id": "2612.07628",
+            "title_en": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+            "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including ",
+            "upvotes": 37,
+            "url": "https://huggingface.co/papers/2612.07628",
+            "title_cn": "PokéWorld：为长达数小时的角色扮演游戏训练视频世界模型",
+            "note": "构建带程序状态标注的宝可梦基准，考察世界模型能否保持数小时历史一致性。"
+          },
+          {
+            "id": "2611.35062",
+            "title_en": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+            "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state contr",
+            "upvotes": 31,
+            "url": "https://huggingface.co/papers/2611.35062",
+            "title_cn": "迈向社交世界模型：涌现故事与可玩电影世界",
+            "note": "提出Zoooo-WM，围绕长程社会演化与显式状态控制构建可持续虚拟社会。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "items": [
+          {
+            "id": "2611.41659",
+            "title_en": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+            "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real scree",
+            "upvotes": 217,
+            "url": "https://huggingface.co/papers/2611.41659",
+            "title_cn": "该看多快：GUI定位能匹配人类效率吗？",
+            "note": "构建九千余项GUI定位效率基准，以人类为参照评测智能体准确率与延迟权衡。"
+          },
+          {
+            "id": "2612.03907",
+            "title_en": "Recurloop Transformer: Superposition Across Depth and Tokens",
+            "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the nex",
+            "upvotes": 135,
+            "url": "https://huggingface.co/papers/2612.03907",
+            "title_cn": "Recurloop Transformer：跨深度与Token的叠加复用",
+            "note": "在固定参数下沿深度循环与跨Token循环两个维度复用共享权重以提升效率。"
+          },
+          {
+            "id": "2612.05086",
+            "title_en": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+            "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and cam",
+            "upvotes": 118,
+            "url": "https://huggingface.co/papers/2612.05086",
+            "title_cn": "首尔世界模型2：从地面到天空的真实城市智能体仿真",
+            "note": "让智能体自主决定城市场景的含义及观测位置与高度，实现从地面到天空的仿真。"
+          },
+          {
+            "id": "2612.06322",
+            "title_en": "Agentic Geometric Perception",
+            "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combinatio",
+            "upvotes": 92,
+            "url": "https://huggingface.co/papers/2612.06322",
+            "title_cn": "智能体几何感知",
+            "note": "探索智能体动态组合工具、检查中间结果，从图像视频中恢复三维结构与运动。"
+          },
+          {
+            "id": "2612.05524",
+            "title_en": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+            "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation",
+            "upvotes": 52,
+            "url": "https://huggingface.co/papers/2612.05524",
+            "title_cn": "AnyFlow 2.0：带分布轨迹回归的大规模视频扩散蒸馏",
+            "note": "针对少步扩散蒸馏多样性损失，提出单阶段联合轨迹与分布蒸馏方法。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "items": [
+          {
+            "id": "2612.04362",
+            "title_en": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+            "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVers",
+            "upvotes": 211,
+            "url": "https://huggingface.co/papers/2612.04362",
+            "title_cn": "EmbodiVerse：面向开放世界具身形态的通用物理智能基准",
+            "note": "构建覆盖143种具身形态、1000项任务的基准，评测非理想条件下的物理智能。"
+          },
+          {
+            "id": "2612.03216",
+            "title_en": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+            "summary": "Pretrained Vision-Language Models (VLMs) have demonstrated remarkable capabilities in visual understanding, yet extending these established foundations to image generation within Unified Multimodal Models (UMMs) remains challenging. Rather than relying on independent diffusion backbones or auxiliary VAE representations, we introduce Beers, an end-to-end UMM that directly preserves the native visual encoder and language backbone of a pretrained VLM, fully sharing multimodal computation across und",
+            "upvotes": 113,
+            "url": "https://huggingface.co/papers/2612.03216",
+            "title_cn": "Beers：在预训练视觉语言模型中解锁像素空间生成",
+            "note": "复用预训练VLM原生视觉编码器与语言骨干，端到端实现像素空间图像生成。"
+          },
+          {
+            "id": "2612.01618",
+            "title_en": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+            "summary": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer i",
+            "upvotes": 90,
+            "url": "https://huggingface.co/papers/2612.01618",
+            "title_cn": "WeGen2：面向统一多模态创作的原生像素空间建模",
+            "note": "设计非对称混合Transformer，在原生像素空间统一理解与生成。"
+          },
+          {
+            "id": "2612.04349",
+            "title_en": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+            "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improve",
+            "upvotes": 72,
+            "url": "https://huggingface.co/papers/2612.04349",
+            "title_cn": "从正确视角看运动：用问题对齐的相对轨迹提升MLLM的4D理解",
+            "note": "发现按问题视角表达相对轨迹比世界坐标轨迹更能提升4D问答表现。"
+          },
+          {
+            "id": "2612.03900",
+            "title_en": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+            "summary": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over roll",
+            "upvotes": 64,
+            "url": "https://huggingface.co/papers/2612.03900",
+            "title_cn": "DiffusionPOND：面向少步扩散模型的可扩展在线强化学习",
+            "note": "仅基于rollout分布匹配做在线强化学习，去除教师、奖励梯度与似然依赖。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "items": [
+          {
+            "id": "2612.02428",
+            "title_en": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+            "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We ca",
+            "upvotes": 125,
+            "url": "https://huggingface.co/papers/2612.02428",
+            "title_cn": "视频模型作为生成式渲染器：基础、接口、系统与展望",
+            "note": "综述视频模型与场景构建分离的趋势，把视频模型定位为生成式渲染器。"
+          },
+          {
+            "id": "2612.02442",
+            "title_en": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+            "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch;",
+            "upvotes": 116,
+            "url": "https://huggingface.co/papers/2612.02442",
+            "title_cn": "Freehand：苦涩教训降临智能体框架",
+            "note": "论证智能体框架中预设提示、工具与压缩策略如同旧知识，终将被通用方法超越。"
+          },
+          {
+            "id": "2612.02084",
+            "title_en": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+            "summary": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning a",
+            "upvotes": 61,
+            "url": "https://huggingface.co/papers/2612.02084",
+            "title_cn": "Sage-Interaction：带智能体任务委派的Omni交互模型",
+            "note": "结合全双工交流与异步后台任务委派，用角色扮演多智能体系统生成交互数据。"
+          },
+          {
+            "id": "2612.02356",
+            "title_en": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+            "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components,",
+            "upvotes": 56,
+            "url": "https://huggingface.co/papers/2612.02356",
+            "title_cn": "Sage-Med-Harness：用协同演化组件生态扩展医疗智能体",
+            "note": "构建统一医疗组件生态与协同演化框架，按需组装可扩展的医疗智能体。"
+          },
+          {
+            "id": "2611.41901",
+            "title_en": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+            "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an inco",
+            "upvotes": 48,
+            "url": "https://huggingface.co/papers/2611.41901",
+            "title_cn": "EnvOpt：面向智能体后训练的闭环环境优化",
+            "note": "针对工具智能体训练中行为与训练意图脱节，提出闭环环境优化保持可执行连接。"
+          }
+        ]
+      }
+    ],
+    "models_summary": "第 6~10 条都是 Qwen4-35B-A3B 这一多模态模型的不同版本：官方原版、社区 GGUF 量化版、无审查版和特殊量化版。可以看出热门模型往往围绕一个基座迅速衍生出量化、去审查等变体，方便不同本地环境使用。想跟进 AI 圈或备考的人，值得留意「基座模型 + 量化分发」这一常见生态，并学会区分官方版与社区改版。",
+    "papers_summary": "这批论文集中在几条主线：一是智能体，包括公司协作、GUI操作、科研实验、医疗与自我改进评测；二是世界模型与视频生成，强调可编程、长时一致和实时渲染；三是多模态统一模型与嵌入，覆盖图像、音频、视频；四是高效架构，如稀疏注意力、循环Transformer和扩散蒸馏。新手可记住关键词：智能体评测、世界模型、多模态统一、稀疏注意力、递归自我改进。"
+  }
+}
