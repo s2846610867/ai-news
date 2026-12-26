@@ -6,16 +6,19 @@ on:
     - cron: '0 22 * * *'   # 22:00 UTC = 06:00 Asia/Shanghai (UTC+8)
   workflow_dispatch:
     inputs:
+      target_date:
+        description: '补录日期 (YYYY-MM-DD，留空则使用今天)'
+        required: false
+        type: string
+        default: ''
       force:
         description: '强制重新生成今天的日报（手动测试用）'
         type: boolean
         default: true
 
-# 允许工作流把生成的数据提交回仓库
 permissions:
   contents: write
 
-# 同一时间只跑一个，避免并发推送打架
 concurrency:
   group: daily-news
   cancel-in-progress: false
@@ -42,6 +45,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           AI_NEWS_SITE_DIR: ${{ github.workspace }}
           AI_NEWS_AGENT_DIR: ${{ runner.temp }}/agent
+          AI_NEWS_TARGET_DATE: ${{ inputs.target_date }}
         run: |
           mkdir -p "$AI_NEWS_AGENT_DIR"
           FORCE=""
@@ -59,5 +63,9 @@ jobs:
             echo "今天没有变化，跳过提交"
             exit 0
           fi
-          git commit -m "更新 AI 日报 $(TZ=Asia/Shanghai date +%Y-%m-%d)"
+          TARGET_DATE="${{ inputs.target_date }}"
+          if [ -z "$TARGET_DATE" ]; then
+            TARGET_DATE="$(TZ=Asia/Shanghai date +%Y-%m-%d)"
+          fi
+          git commit -m "更新 AI 日报 $TARGET_DATE"
           git push origin HEAD:${{ github.ref_name }}
