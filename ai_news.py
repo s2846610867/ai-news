@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+
 """
 AI 日报生成器
 功能: 每天从 RSS + DuckDuckGo 抓取 AI 新闻, DeepSeek 整理, 生成桌面 HTML 日报
@@ -30,7 +31,7 @@ from dotenv import load_dotenv
 
 # —— 时区: 统一钉成北京时间, 避免在 UTC 服务器(GitHub Actions)上 datetime.now() 差一天 ——
 os.environ["TZ"] = "Asia/Shanghai"
-time.tzset()
+time.tzset(); TARGET_DATE = os.getenv("AI_NEWS_TARGET_DATE", "").strip(); RUN_DATE = datetime.strptime(TARGET_DATE, "%Y-%m-%d").date() if TARGET_DATE else datetime.now().date()
 
 # —— 路径配置 (均可被环境变量覆盖, 默认与本地 Mac 行为一致) ————————
 AGENT_DIR = Path(os.getenv("AI_NEWS_AGENT_DIR", str(Path.home() / "DeepSeek智能体")))
@@ -305,7 +306,7 @@ def fetch_ddg() -> list:
             log("⚠️ 未安装 ddgs / duckduckgo_search, 跳过搜索")
             return []
 
-    today = datetime.now().strftime("%Y年%m月%d日")
+    today = RUN_DATE.strftime("%Y年%m月%d日")
     queries = [
         f"人工智能 AI 新闻 {today}",
         f"大模型 ChatGPT Claude Gemini {today}",
@@ -375,7 +376,7 @@ def process_with_deepseek(news_items: list, api_key: str, recent_articles: list 
 
     news_items = news_items[:50]
 
-    today = datetime.now().strftime("%Y年%m月%d日")
+    today = RUN_DATE.strftime("%Y年%m月%d日")
     news_text = "\n\n".join([
         f"[{i+1}] 标题: {item['title']}\n摘要: {item['snippet']}\n来源: {item['source']}\n链接: {item['url']}"
         for i, item in enumerate(news_items)
@@ -585,7 +586,7 @@ def fetch_github() -> dict:
     except Exception as e:
         log(f"GitHub 星标总榜失败: {e}")
     try:
-        since = (datetime.now() - timedelta(days=14)).strftime("%Y-%m-%d")
+        since = (datetime.combine(RUN_DATE, datetime.min.time()) - timedelta(days=14)).strftime("%Y-%m-%d")
         result["trending"] = _gh_merge_topics(f"created:>{since}", 5,
                                             [r["name"] for r in result["top_starred"]])
     except Exception as e:
@@ -732,7 +733,7 @@ def fetch_hf_papers(num_days: int = 7, per_day: int = 5, max_lookback: int = 21)
     for back in range(max_lookback):
         if len(groups) >= num_days:
             break
-        d = (datetime.now() - timedelta(days=back)).strftime("%Y-%m-%d")
+        d = (datetime.combine(RUN_DATE, datetime.min.time()) - timedelta(days=back)).strftime("%Y-%m-%d")
         try:
             data = _hf_get(f"/api/daily_papers?date={d}")
         except Exception as e:
@@ -1595,7 +1596,7 @@ def parse_args():
 
 
 def main(force=False):
-    today = datetime.now().strftime("%Y-%m-%d")
+    today = RUN_DATE.strftime("%Y-%m-%d")
     log("=" * 40)
     log("AI 日报生成器启动")
 
