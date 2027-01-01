@@ -1,0 +1,641 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01 10:22",
+  "notices": [],
+  "articles": [
+    {
+      "title": "AI自己发明了奇怪的数学",
+      "summary": "TechCrunch报道，AI可能正在产生自己的新想法，包括一种专家都觉得奇怪的新数学。",
+      "why": "说明AI不只是工具，还可能参与创造知识，值得关注其边界。",
+      "category": "模型",
+      "beginner_takeaway": "AI能创造新知识吗？这会是长期话题。",
+      "for_me": "",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "source_title": "AI is coming up with math that even experts find strange",
+      "source_name": "TechCrunch AI"
+    },
+    {
+      "title": "英伟达投资的公司可能被“晾着”",
+      "summary": "The Verge报道，英伟达投资了一批买芯片租算力的公司，但这些公司2027年可能面临动荡。",
+      "why": "算力是AI的基础，这类公司的命运会影响AI工具的价格和可用性。",
+      "category": "公司",
+      "beginner_takeaway": "留意AI算力市场的变化，它和AI服务价格有关。",
+      "for_me": "",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source_title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source_name": "The Verge AI"
+    },
+    {
+      "title": "AI数据中心用电量惊人",
+      "summary": "The Verge报道，Meta在路易斯安那州的新AI数据中心预计年耗电量是纽奥尔良市的三倍。",
+      "why": "AI的电力消耗正在影响当地能源和电网，是普通人能感知的AI成本。",
+      "category": "应用",
+      "beginner_takeaway": "AI不只是屏幕里的事，它也在消耗现实资源。",
+      "for_me": "",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source_title": "2026’s biggest power play",
+      "source_name": "The Verge AI"
+    },
+    {
+      "title": "2027年十大突破性技术即将揭晓",
+      "summary": "MIT科技评论将于1月12日举办活动，首次公布2027年十大突破性技术榜单。",
+      "why": "这是了解年度重要技术趋势的窗口，适合想跟上AI圈的人关注。",
+      "category": "应用",
+      "beginner_takeaway": "可以留意榜单里有没有和AI相关的技术。",
+      "for_me": "",
+      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027",
+      "source_title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+      "source_name": "MIT科技评论"
+    },
+    {
+      "title": "2027年网络安全四大预测",
+      "summary": "MIT科技评论发布2027年网络安全预测，提到2026年AI发现的漏洞曾引发多起软件更新事故。",
+      "why": "AI既在帮找漏洞，也可能带来新的安全风险，和每个人上网有关。",
+      "category": "政策",
+      "beginner_takeaway": "AI安全不只是技术问题，也影响日常软件使用。",
+      "for_me": "",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
+      "source_title": "Four predictions for cybersecurity in 2027",
+      "source_name": "MIT科技评论"
+    },
+    {
+      "title": "国产GPU晶圆纯国产化",
+      "summary": "量子位报道，国产GPU迎来高光时刻，一片晶圆实现纯国产，10余款新品齐发，开发者突破100万。",
+      "why": "国产AI芯片的进展关系到国内AI工具和服务的底层供给。",
+      "category": "公司",
+      "beginner_takeaway": "国产GPU的进展值得持续关注。",
+      "for_me": "",
+      "url": "https://www.qbitai.com/2026/12/520127.html",
+      "source_title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+      "source_name": "量子位"
+    },
+    {
+      "title": "高德发布具身仿真平台",
+      "summary": "阿里巴巴旗下高德发布具身仿真平台ABot-Sim 0，称打通具身仿真训练全链路，真机补拣货成功率超90%。",
+      "why": "机器人训练需要仿真平台，这类基础设施的进展会影响机器人落地速度。",
+      "category": "机器人",
+      "beginner_takeaway": "仿真平台是机器人训练的重要一环，可以留意。",
+      "for_me": "",
+      "url": "https://www.qbitai.com/2026/12/520106.html",
+      "source_title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+      "source_name": "量子位"
+    }
+  ],
+  "plain_summary": "TechCrunch报道，AI可能正在产生包括新数学在内的新想法，专家也感到陌生。The Verge称，英伟达投资的一批买芯片租算力公司2027年可能面临动荡；Meta在路易斯安那州的新AI数据中心预计年耗电量是纽奥尔良市的三倍。MIT科技评论将公布2027年十大突破性技术榜单，并发布网络安全预测，提到2026年AI发现的漏洞曾引发多起软件更新事故。国内方面，量子位报道国产GPU实现一片晶圆纯国产，10余款新品齐发，开发者突破100万；高德发布具身仿真平台ABot-Sim 0，称真机补拣货成功率超90%。",
+  "github": {
+    "top_starred": [
+      {
+        "name": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
+        "stars": 332734,
+        "forks": 48400,
+        "language": "JavaScript",
+        "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "tagline": "为多种AI编程代理提供性能优化与记忆安全等能力",
+        "explanation": "这是一个面向Claude Code、Codex、Opencode、Cursor等AI编程代理的增强系统，提供技能、直觉、记忆、安全及研究优先的开发能力。它主要解决代理在编程任务中表现和可靠性不足的问题，适合希望提升AI编程助手效率与安全性的开发者。项目描述信息有限，请查看原项目确认具体功能。"
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "stars": 278586,
+        "forks": 64045,
+        "language": "Python",
+        "desc": "The agent that grows with you",
+        "tagline": "一个会随你成长而进化的AI代理",
+        "explanation": "项目描述只有一句“会随你成长的代理”，信息非常有限，无法确认其具体功能、使用方式和适用场景。从名称看它属于AI代理类项目，但仅凭现有材料不能判断它解决什么问题或适合谁使用。项目描述信息有限，请查看原项目确认具体功能。"
+      },
+      {
+        "name": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "stars": 227418,
+        "forks": 11856,
+        "language": "TypeScript",
+        "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "tagline": "让AI代理连接网页与知识库的知识基础设施",
+        "explanation": "Firecrawl为AI代理提供知识基础设施，把代理连接到网页以及名为Alexandria的其他内容库，让代理获得更丰富的外部信息。它适合需要让AI代理检索网页内容、补充知识来源的开发者或团队。项目描述信息有限，请查看原项目确认具体功能。"
+      },
+      {
+        "name": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "stars": 223267,
+        "forks": 13330,
+        "language": "JavaScript",
+        "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "tagline": "让AI代理像最懒的资深开发者一样思考",
+        "explanation": "这个项目让AI代理模仿“房间里最懒的资深开发者”的思维方式，核心理念是“最好的代码是你从未写过的代码”，即倾向于少写代码、避免不必要的实现。它适合希望AI编程助手更克制、减少冗余代码的场景。项目描述信息有限，请查看原项目确认具体功能。"
+      },
+      {
+        "name": "ollama/ollama",
+        "url": "https://github.com/ollama/ollama",
+        "stars": 192070,
+        "forks": 20045,
+        "language": "Go",
+        "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+        "tagline": "快速运行Inkling、Kimi、GLM、DeepSeek等大模型",
+        "explanation": "Ollama帮助用户快速上手并运行Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma等多种模型。它解决的是模型获取与运行门槛问题，适合想在本地或自己的环境中试用多种大语言模型的用户。项目描述信息有限，请查看原项目确认具体功能。"
+      }
+    ],
+    "trending": [
+      {
+        "name": "thom-heinrich/piratecontextprotocol",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "stars": 2170,
+        "forks": 153,
+        "language": "Python",
+        "desc": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+        "tagline": "用一条链接把LLM连接到你能控制的任何东西",
+        "explanation": "PCP（Pirate Context Protocol）的核心是“一条链接即可把LLM连接到你所控制的任何东西”。其新版本Freebotter为免费聊天机器人提供终端、屏幕共享、无限上传、记忆等功能。适合想让聊天机器人获得更多能力的用户。项目描述信息有限，请查看原项目确认具体功能。"
+      },
+      {
+        "name": "Sudhendra/pretrain-index",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "stars": 1844,
+        "forks": 481,
+        "language": "TypeScript",
+        "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "tagline": "以Markdown为主的预训练知识库与轻量图谱",
+        "explanation": "这是一个Markdown优先的预训练知识库和轻量图谱，包含354份规范、1450条边、24个前沿实验室舰队、1104个经实时验证的来源，并提供REST/Scalar API与MCP接口。适合需要结构化AI知识资料与接口访问的开发者。项目描述信息有限，请查看原项目确认具体功能。"
+      },
+      {
+        "name": "AliSharjeell/BUADive",
+        "url": "https://github.com/AliSharjeell/BUADive",
+        "stars": 1453,
+        "forks": 228,
+        "language": "Rust",
+        "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+        "tagline": "用Rust打造的超快电脑操作代理，可边工作边对话",
+        "explanation": "BUADive是一个用Rust构建的超快“电脑使用代理”，支持在它工作时说话，并可在任务中途改变主意。它适合需要AI代理操作电脑、并能实时语音交互或调整任务方向的场景。项目描述信息有限，请查看原项目确认具体功能。"
+      },
+      {
+        "name": "qybaihe/skyphone",
+        "url": "https://github.com/qybaihe/skyphone",
+        "stars": 1398,
+        "forks": 204,
+        "language": "Rust",
+        "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+        "tagline": "通过语音或文字实时操控安卓手机的命令行工具",
+        "explanation": "skyphone是一个单文件Rust命令行工具，通过WebRTC把安卓手机屏幕串流到ChatGPT的Skydive实时电脑操作引擎，并实时执行语音或文字命令。它适合想用自然语言远程操控安卓手机的用户。项目描述信息有限，请查看原项目确认具体功能。"
+      },
+      {
+        "name": "erfanzar/inferrax",
+        "url": "https://github.com/erfanzar/inferrax",
+        "stars": 1160,
+        "forks": 98,
+        "language": "Rust",
+        "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+        "tagline": "面向苹果芯片的独立Rust大模型推理与服务引擎",
+        "explanation": "inferrax是面向Apple Silicon的独立Rust + Metal 4.1大模型推理与服务引擎，可在约23 GiB内存中运行95B MoE模型。它适合在苹果芯片设备上部署和运行大模型的用户。项目描述信息有限，请查看原项目确认具体功能。"
+      }
+    ]
+  },
+  "huggingface": {
+    "spaces": [
+      {
+        "name": "OpenEvals/local-llm-leaderboard",
+        "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+        "likes": 1733,
+        "sdk": "static",
+        "desc": "Quants and fine-tunes of open models on agentic benchmarks",
+        "tagline": "对比开源模型量化版与微调版的智能体基准榜单",
+        "explanation": "这是一个静态榜单页面，展示开源模型的量化版本和微调版本在智能体（agentic）基准测试上的表现。适合想了解不同开源模型变体在任务执行类测试中成绩差异的人查看。页面为静态展示，具体包含哪些模型和测试项需查看项目页。"
+      },
+      {
+        "name": "Poij3012/Myspace",
+        "url": "https://huggingface.co/spaces/Poij3012/Myspace",
+        "likes": 503,
+        "sdk": "gradio",
+        "desc": "Uncensored Qwen-Image-2.1 generate + edit",
+        "tagline": "基于Qwen-Image-2.1的无审查图像生成与编辑应用",
+        "explanation": "这是一个Gradio在线应用，使用Qwen-Image-2.1模型进行图像生成和编辑，描述中标注为“无审查”（uncensored）。用户可通过网页界面输入内容生成或修改图片。具体支持的操作方式和限制请查看项目页。"
+      },
+      {
+        "name": "Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+        "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+        "likes": 481,
+        "sdk": "gradio",
+        "desc": "Wan2.2 14B Custom Lora,Fast Options, ZeroGPU cost, settings profiles",
+        "tagline": "Wan2.2图生视频模型的自定义LoRA演示应用",
+        "explanation": "这是一个Gradio应用，基于Wan2.2 14B图生视频模型，加载了自定义LoRA，并提供快速选项、ZeroGPU成本设置和参数配置档。用于演示图生视频效果。具体可用功能和运行条件请查看项目页。"
+      },
+      {
+        "name": "hugging-apps/bfs-best-face-swap",
+        "url": "https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap",
+        "likes": 1667,
+        "sdk": "gradio",
+        "desc": "Head swap with the BFS LoRA on Qwen-Image-2.1 (+turbo)",
+        "tagline": "基于Qwen-Image-2.1的换脸LoRA演示应用",
+        "explanation": "这是一个Gradio应用，使用BFS LoRA在Qwen-Image-2.1模型上实现头部替换（head swap），并标注有turbo加速选项。用户可通过网页界面进行换脸类图像处理。具体输入要求和效果请查看项目页。"
+      },
+      {
+        "name": "harness-hub/harness-leaderboard",
+        "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+        "likes": 1204,
+        "sdk": "docker",
+        "desc": "Which coding-agent harness should you use for your model?",
+        "tagline": "对比不同编程智能体框架适配模型的榜单",
+        "explanation": "这是一个Docker部署的榜单项目，主题是“你的模型应该用哪个编程智能体框架（coding-agent harness）”，用于对比不同框架与模型的搭配表现。适合关注AI编程工具选型的人参考。具体评测方法和数据请查看项目页。"
+      }
+    ],
+    "models": [
+      {
+        "name": "TelegramMessenger/TinyASR",
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+        "likes": 3751,
+        "downloads": 0,
+        "pipeline_tag": "automatic-speech-recognition",
+        "tagline": "TelegramMessenger发布的自动语音识别模型",
+        "explanation": "这是一个自动语音识别（ASR）类型的模型，任务类型表明其用于将语音转写为文字。资料不足，具体功能请查看项目页。"
+      },
+      {
+        "name": "openbmb/MiniCPM-o-5_5",
+        "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+        "likes": 958,
+        "downloads": 3182,
+        "pipeline_tag": "any-to-any",
+        "tagline": "OpenBMB发布的任意模态到任意模态模型",
+        "explanation": "这是一个any-to-any类型的模型，任务类型表明其可处理多种模态之间的转换或理解。资料不足，具体功能请查看项目页。"
+      },
+      {
+        "name": "Qwen/Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "likes": 12687,
+        "downloads": 639930,
+        "pipeline_tag": "image-text-to-text",
+        "tagline": "Qwen发布的图像文本输入转文本模型",
+        "explanation": "这是一个image-text-to-text类型的模型，任务类型表明其接收图像和文本输入并输出文本。资料不足，具体功能请查看项目页。"
+      },
+      {
+        "name": "FermionResearch/Neutrino-2",
+        "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+        "likes": 1243,
+        "downloads": 21384,
+        "pipeline_tag": "text-generation",
+        "tagline": "FermionResearch发布的文本生成模型",
+        "explanation": "这是一个text-generation类型的模型，任务类型表明其用于根据输入文本生成文本。资料不足，具体功能请查看项目页。"
+      },
+      {
+        "name": "sand-ai/MAGI-2",
+        "url": "https://huggingface.co/sand-ai/MAGI-2",
+        "likes": 686,
+        "downloads": 1919,
+        "pipeline_tag": "text-to-video",
+        "tagline": "sand-ai发布的文本生成视频模型",
+        "explanation": "这是一个text-to-video类型的模型，任务类型表明其根据文本描述生成视频。资料不足，具体功能请查看项目页。"
+      }
+    ],
+    "papers": [
+      {
+        "date": "2026-12-31",
+        "items": [
+          {
+            "id": "2612.47164",
+            "title_en": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+            "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adapt",
+            "upvotes": 108,
+            "url": "https://huggingface.co/papers/2612.47164",
+            "title_cn": "WoRV-0：基于仿真演示、具备记忆与推理的原生机器人控制",
+            "note": "用仿真训练9B模型，让机器人记住不可见信息并推理行动。"
+          },
+          {
+            "id": "2612.48994",
+            "title_en": "Omni Agents' Last Exam",
+            "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this ga",
+            "upvotes": 93,
+            "url": "https://huggingface.co/papers/2612.48994",
+            "title_cn": "全能智能体的终极考试",
+            "note": "提出新基准，考察智能体独立完成真实音视频专业工作流的能力。"
+          },
+          {
+            "id": "2612.45391",
+            "title_en": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+            "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, a",
+            "upvotes": 76,
+            "url": "https://huggingface.co/papers/2612.45391",
+            "title_cn": "Reelvolve：递归自进化的代码-视频智能体",
+            "note": "让代码与视频模型协作，解决生成视频偏离或过度遵循代码的问题。"
+          },
+          {
+            "id": "2612.47620",
+            "title_en": "Learning the dynamics of clinical trajectories during hospitalization",
+            "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corp",
+            "upvotes": 65,
+            "url": "https://huggingface.co/papers/2612.47620",
+            "title_cn": "学习住院期间临床轨迹的动态变化",
+            "note": "构建医疗世界模型，整合住院多源数据以学习患者临床轨迹。"
+          },
+          {
+            "id": "2612.48821",
+            "title_en": "SkyCUA: Towards Real-Time Computer-Use Agents",
+            "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast pol",
+            "upvotes": 48,
+            "url": "https://huggingface.co/papers/2612.48821",
+            "title_cn": "SkyCUA：迈向实时计算机使用智能体",
+            "note": "双速框架：快速策略直接预测点击，同时保留慢速推理能力。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "items": [
+          {
+            "id": "2612.45409",
+            "title_en": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+            "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a ",
+            "upvotes": 112,
+            "url": "https://huggingface.co/papers/2612.45409",
+            "title_cn": "YiMu：实时多方式控制你的虚拟形象",
+            "note": "面向交互视频生成，支持实时音视频虚拟形象并响应连续控制信号。"
+          },
+          {
+            "id": "2612.44245",
+            "title_en": "When Agents Can Rewrite Model Weights",
+            "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared w",
+            "upvotes": 91,
+            "url": "https://huggingface.co/papers/2612.44245",
+            "title_cn": "当智能体能改写模型权重时",
+            "note": "测试无梯度直接改权重的编码智能体，发现改格式和修故障更有效。"
+          },
+          {
+            "id": "2612.43788",
+            "title_en": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+            "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose ",
+            "upvotes": 51,
+            "url": "https://huggingface.co/papers/2612.43788",
+            "title_cn": "Ruler-SI：面向智能体自我改进的噪声校准自适应验证",
+            "note": "针对评估噪声，自适应决定验证预算以可靠判断智能体是否真进步。"
+          },
+          {
+            "id": "2612.43893",
+            "title_en": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+            "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input ke",
+            "upvotes": 40,
+            "url": "https://huggingface.co/papers/2612.43893",
+            "title_cn": "HyperCLOVA X OMNI：为真实服务编排有用可靠的智能体",
+            "note": "多模态智能体模型，支持文本图像视频音频输入并输出工具调用。"
+          },
+          {
+            "id": "2612.45443",
+            "title_en": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+            "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subseq",
+            "upvotes": 35,
+            "url": "https://huggingface.co/papers/2612.45443",
+            "title_cn": "HandCrafter：基于多视角视频扩散先验的单目3D手部运动重建",
+            "note": "用生成式多视角框架合成互补视角，缓解遮挡下的手部重建歧义。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-29",
+        "items": [
+          {
+            "id": "2612.45408",
+            "title_en": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+            "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as conventional generative models are primarily designed for offline synthesis. To address this challenge, we present GWM-Elysium-v1, an Agent-Driven Real-Time Omni Streaming Interactive World Model that un",
+            "upvotes": 341,
+            "url": "https://huggingface.co/papers/2612.45408",
+            "title_cn": "GWM-Elysium-v1：面向实时全模态流式交互的智能体驱动世界模型",
+            "note": "提出智能体驱动的实时流式世界模型，兼顾规划与连续音视频生成。"
+          },
+          {
+            "id": "2612.44721",
+            "title_en": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+            "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from backg",
+            "upvotes": 83,
+            "url": "https://huggingface.co/papers/2612.44721",
+            "title_cn": "LLaDA3.0-Live：实时全双工中的听、说与委派",
+            "note": "开源全双工语音模型，统一感知生成与委派，处理停顿和打断。"
+          },
+          {
+            "id": "2612.45387",
+            "title_en": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+            "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, ",
+            "upvotes": 36,
+            "url": "https://huggingface.co/papers/2612.45387",
+            "title_cn": "共同前瞻、局部行动：学习多机器人操作的共享预测大脑",
+            "note": "提出共享预测框架，兼顾各机器人独立控制与团队全局协调。"
+          },
+          {
+            "id": "2612.42213",
+            "title_en": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+            "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraA",
+            "upvotes": 30,
+            "url": "https://huggingface.co/papers/2612.42213",
+            "title_cn": "TerraWeld：从不完美生成视角构建持久3D世界",
+            "note": "从稀疏生成全景图重建持久3D高斯场景，先建几何骨架再补细节。"
+          },
+          {
+            "id": "2612.41976",
+            "title_en": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+            "summary": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while",
+            "upvotes": 24,
+            "url": "https://huggingface.co/papers/2612.41976",
+            "title_cn": "基于非对称自博弈的实时计算机使用智能体",
+            "note": "4B执行器配监督者，实现实时GUI操作与规划纠错。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-28",
+        "items": [
+          {
+            "id": "2612.41456",
+            "title_en": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+            "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, predicti",
+            "upvotes": 101,
+            "url": "https://huggingface.co/papers/2612.41456",
+            "title_cn": "一个原生多模态大模型统一流式空间推理与重建",
+            "note": "单次因果前向同时完成视频流空间推理与3D重建。"
+          },
+          {
+            "id": "2612.34357",
+            "title_en": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+            "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learnin",
+            "upvotes": 62,
+            "url": "https://huggingface.co/papers/2612.34357",
+            "title_cn": "角度调度Muon：用显式调度替代隐式步长衰减",
+            "note": "发现Muon权重增长导致隐式步长衰减，提出显式角度调度。"
+          },
+          {
+            "id": "2612.37610",
+            "title_en": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+            "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction.",
+            "upvotes": 33,
+            "url": "https://huggingface.co/papers/2612.37610",
+            "title_cn": "说、规划、切换：面向变化用户意图的基准与交互智能体框架",
+            "note": "提出语音交互任务切换基准，考察机器人不重置环境地切换任务。"
+          },
+          {
+            "id": "2612.39241",
+            "title_en": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+            "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from ",
+            "upvotes": 19,
+            "url": "https://huggingface.co/papers/2612.39241",
+            "title_cn": "别只标错误，给模型指条路——SteerGen：用数据-时间策略引导LLM智能体",
+            "note": "在拒绝后给出纠正引导，帮助智能体遵循多步工具调用策略。"
+          },
+          {
+            "id": "2612.41334",
+            "title_en": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+            "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised ",
+            "upvotes": 18,
+            "url": "https://huggingface.co/papers/2612.41334",
+            "title_cn": "NumericBridge：大规模缓解现有GPU与NPU栈的数值差异",
+            "note": "开源框架诊断并缓解GPU与NPU间推理和训练的数值不一致。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "items": [
+          {
+            "id": "2612.41291",
+            "title_en": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+            "summary": "Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding something else. Testing only the latest request can miss the loss. Reusing every earlier test can penalize a change the user requested.\n  We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. We track",
+            "upvotes": 259,
+            "url": "https://huggingface.co/papers/2612.41291",
+            "title_cn": "3DGameAgentBench：在需求变化下评估编码智能体",
+            "note": "跟踪多轮需求变更，检测智能体是否误删或破坏已有功能。"
+          },
+          {
+            "id": "2612.41450",
+            "title_en": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+            "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+            "upvotes": 204,
+            "url": "https://huggingface.co/papers/2612.41450",
+            "title_cn": "RSIBench：AI智能体能改进自己的运行框架吗？",
+            "note": "提出基准测试智能体自我改进框架的能力及泛化性。"
+          },
+          {
+            "id": "2612.32186",
+            "title_en": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+            "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent ",
+            "upvotes": 86,
+            "url": "https://huggingface.co/papers/2612.32186",
+            "title_cn": "ReSink：为何保留循环状态会破坏混合LLM的注意力汇",
+            "note": "发现混合模型保留循环状态会引发重复循环，揭示注意力汇机制。"
+          },
+          {
+            "id": "2612.35524",
+            "title_en": "Omni-Agent: Harnessing Agents for Any Modality",
+            "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds ",
+            "upvotes": 76,
+            "url": "https://huggingface.co/papers/2612.35524",
+            "title_cn": "Omni-Agent：利用智能体处理任意模态",
+            "note": "开源智能体框架，无需训练即可让任意LLM理解多种非文本模态。"
+          },
+          {
+            "id": "2612.31967",
+            "title_en": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+            "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context",
+            "upvotes": 66,
+            "url": "https://huggingface.co/papers/2612.31967",
+            "title_cn": "组织化AGI：从自主智能体到自进化组织",
+            "note": "提出从独立智能体走向具有角色、共享记忆和规则的自进化组织。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "items": [
+          {
+            "id": "2612.39766",
+            "title_en": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+            "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+            "upvotes": 246,
+            "url": "https://huggingface.co/papers/2612.39766",
+            "title_cn": "WebsiteBench：AI智能体能通过浏览器探索重建网站吗？",
+            "note": "基准测试智能体仅靠浏览器交互重建完整网站外观与行为的能力。"
+          },
+          {
+            "id": "2612.37536",
+            "title_en": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+            "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our",
+            "upvotes": 231,
+            "url": "https://huggingface.co/papers/2612.37536",
+            "title_cn": "学习该记住什么：面向长期AI智能体的专用记忆写入器",
+            "note": "训练专用记忆写入模型，兼顾信息完整性、结构一致性与成本。"
+          },
+          {
+            "id": "2612.37079",
+            "title_en": "Parallelizing Flows for One-Pass Action Generation",
+            "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replann",
+            "upvotes": 93,
+            "url": "https://huggingface.co/papers/2612.37079",
+            "title_cn": "并行化流模型实现单次前向动作生成",
+            "note": "在单次前向中并行去噪多个时间步，加速机器人流策略响应。"
+          },
+          {
+            "id": "2612.32044",
+            "title_en": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+            "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack ",
+            "upvotes": 66,
+            "url": "https://huggingface.co/papers/2612.32044",
+            "title_cn": "集中梯度放大遗忘：面向持续多模态学习的主导方向投影",
+            "note": "发现更新集中在共享高敏感参数会加剧遗忘，提出投影方法缓解。"
+          },
+          {
+            "id": "2612.39625",
+            "title_en": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+            "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution",
+            "upvotes": 62,
+            "url": "https://huggingface.co/papers/2612.39625",
+            "title_cn": "Agent-Venus：在高效智能体中推进能力-安全前沿",
+            "note": "提出内在安全的混合专家智能体，兼顾能力与安全执行。"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "items": [
+          {
+            "id": "2612.36899",
+            "title_en": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+            "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning comp",
+            "upvotes": 103,
+            "url": "https://huggingface.co/papers/2612.36899",
+            "title_cn": "WorkX：隐私优先且高性价比的AI助手",
+            "note": "桌面智能体按需在本地与云端模型间选择，兼顾隐私与成本。"
+          },
+          {
+            "id": "2612.35593",
+            "title_en": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+            "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three",
+            "upvotes": 96,
+            "url": "https://huggingface.co/papers/2612.35593",
+            "title_cn": "MiniSkydive：探索面向实时计算机使用与交互的开源全双工智能体",
+            "note": "免训练全双工智能体，支持实时桌面操作与语音交互。"
+          },
+          {
+            "id": "2612.35112",
+            "title_en": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+            "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills ",
+            "upvotes": 68,
+            "url": "https://huggingface.co/papers/2612.35112",
+            "title_cn": "med-e1：通过递归自我改进构建医疗智能体行动基础设施",
+            "note": "用插件库配对临床技能与工具，递归自改进医疗智能体基础设施。"
+          },
+          {
+            "id": "2612.35514",
+            "title_en": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+            "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates.",
+            "upvotes": 64,
+            "url": "https://huggingface.co/papers/2612.35514",
+            "title_cn": "按SIMON所说做：面向人形机器人的智能体自改进运动合成",
+            "note": "用编码智能体生成可编辑动作代码，对比仿真与执行来迭代改进。"
+          },
+          {
+            "id": "2612.30173",
+            "title_en": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+            "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, a",
+            "upvotes": 47,
+            "url": "https://huggingface.co/papers/2612.30173",
+            "title_cn": "AstraBrain-Agent：面向并发人机交互与常驻角色的实时智能体机器人",
+            "note": "让机器人持续执行常驻角色，在与人交互时不暂停推理。"
+          }
+        ]
+      }
+    ],
+    "models_summary": "这五个模型覆盖语音识别、多模态任意转换、图文理解、文本生成和文生视频，说明热门模型正从单一文本任务扩展到多模态和生成式应用。对跟进AI圈和备考AI方向的人来说，值得注意任务类型标签如何区分模型能力，以及多模态、生成式方向是当前关注重点。",
+    "papers_summary": "这批论文集中在智能体（Agent）方向：实时计算机操作、全双工语音交互、自我改进与记忆、多模态世界模型，以及机器人和医疗等落地场景。新手可记住几个关键词：Agent、全双工、世界模型、自我改进、多模态、实时推理、基准测试（Benchmark）。"
+  }
+}
